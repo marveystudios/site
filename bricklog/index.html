@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrickLog — Marvey Studios</title>
+  <meta name="description" content="BrickLog helps you catalog your LEGO sets, track minifigures, and manage your wishlist. The simple way to organize your brick collection.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="../">Marvey Studios</a>
+      <nav class="site-nav">
+        <a href="#features">Features</a>
+        <a href="#contact">Support</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="hero-tag">🧱 For LEGO® Fans</span>
+        <h1>Track Your LEGO Collection</h1>
+        <p>BrickLog helps you catalog your sets, track minifigures, and manage your wishlist. The simple way to organize your brick collection.</p>
+        <a href="https://apps.apple.com/app/bricklog/id6757165461" target="_blank" rel="noopener" style="display:inline-block; margin-top:16px;">
+          <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44">
+        </a>
+      </div>
+    </section>
+
+    <section class="features-bg" id="features">
+      <div class="wrap">
+        <h2 class="section-title">Everything You Need</h2>
+        <div class="features-grid">
+
+          <div class="feature-card">
+            <span class="icon">📦</span>
+            <h3>Collection Tracking</h3>
+            <p>Catalog all your LEGO sets in one place. Track what you own, what's built, and what's boxed.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="icon">👤</span>
+            <h3>Minifigure Details</h3>
+            <p>See all the minifigures included with each set. Know exactly which figures came with your collection.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="icon">⭐</span>
+            <h3>Wishlist</h3>
+            <p>Plan your next purchases. Keep a wishlist of sets you want to add to your collection.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="icon">📊</span>
+            <h3>Statistics</h3>
+            <p>See insights about your collection. Total pieces, themes, and more at a glance.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="icon">📥</span>
+            <h3>CSV Import &amp; Export</h3>
+            <p>Bring your existing list in with a CSV file, or export your collection whenever you like. Set numbers like 10316 are matched automatically.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="icon">📱</span>
+            <h3>Native iOS Experience</h3>
+            <p>Supports light and dark mode, iCloud sync across your devices, and feels right at home on your iPhone.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="screenshots wrap">
+      <h2 class="section-title">See It in Action</h2>
+      <div class="screenshots-scroll">
+        <img src="collection.png" alt="Collection view">
+        <img src="collection-setdetail.png" alt="Set details in the collection">
+        <img src="statistics1.png" alt="Statistics">
+        <img src="wishlist.png" alt="Wishlist view">
+        <img src="wishlist-setdetail.png" alt="Set details in the wishlist">
+        <img src="settings-dark.png" alt="Settings in dark mode">
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact">
+      <h2>Support</h2>
+      <p>Questions, feedback, or a problem with BrickLog? Send a message and I'll get back to you.</p>
+      <a class="contact-link" href="mailto:hi@marveystudios.com?subject=BrickLog">📧 hi@marveystudios.com</a>
+      <a class="contact-link" href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">📷 @marvey_studios</a>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="../privacy.html">Privacy Policy</a>
+      <span class="footer-sep">·</span>
+      <a href="terms.html">Terms of Service</a>
+      <span class="footer-sep">·</span>
+      &copy; 2026 Marvey Studios<br>
+      LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this app.
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    const stored = localStorage.getItem('theme');
+    if (stored) root.setAttribute('data-theme', stored);
+    updateIcon();
+
+    toggle.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      const next = current === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      updateIcon();
+    });
+
+    function updateIcon() {
+      const current = root.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      toggle.textContent = current === 'dark' ? '☀️' : '🌙';
+    }
+  </script>
+
+</body>
+</html>

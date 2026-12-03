@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrickLog Terms of Service — Marvey Studios</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="../">Marvey Studios</a>
+      <nav class="site-nav">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap" style="padding: 48px 0 72px;">
+      <h1 style="font-size:28px; margin-bottom:4px;">BrickLog Terms of Service</h1>
+      <p style="color:var(--text-secondary); font-size:14px; margin-top:0;">Last updated: 3 December 2026</p>
+
+      <h2>Agreement to Terms</h2>
+      <p>By downloading, installing, or using BrickLog ("the app"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the app.</p>
+
+      <h2>Description of Service</h2>
+      <p>BrickLog is a mobile application that helps users catalog and manage their LEGO® set collections, track minifigures, and maintain wishlists. The app is provided by Marvey Studios ("we", "us", or "our").</p>
+
+      <h2>Use of the App</h2>
+      <p>You agree to use BrickLog only for lawful purposes and in accordance with these Terms. You agree not to:</p>
+      <ul>
+        <li>Use the app in any way that violates applicable laws or regulations</li>
+        <li>Attempt to interfere with or disrupt the app's functionality</li>
+        <li>Reverse engineer, decompile, or disassemble the app</li>
+        <li>Remove any copyright or proprietary notices from the app</li>
+      </ul>
+
+      <h2>Intellectual Property</h2>
+      <p>The app and its original content, features, and functionality are owned by Marvey Studios and are protected by international copyright, trademark, and other intellectual property laws.</p>
+      <p>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this application. All LEGO® set data, images, and related content are property of their respective owners.</p>
+
+      <h2>Third-Party Services</h2>
+      <p>The app may use third-party services, including but not limited to:</p>
+      <ul>
+        <li><strong>Rebrickable:</strong> For LEGO set data and images. Use of this data is subject to Rebrickable's terms of service.</li>
+        <li><strong>Apple iCloud:</strong> For data synchronization across devices. Use is subject to Apple's terms of service.</li>
+      </ul>
+      <p>We are not responsible for the content, privacy policies, or practices of any third-party services.</p>
+
+      <h2>User Data</h2>
+      <p>Your collection data is stored locally on your device and optionally in your iCloud account. You are responsible for maintaining backups of your data. We are not responsible for any loss of data.</p>
+
+      <h2>Disclaimer of Warranties</h2>
+      <p>The app is provided "as is" and "as available" without warranties of any kind, either express or implied. We do not warrant that:</p>
+      <ul>
+        <li>The app will be uninterrupted, secure, or error-free</li>
+        <li>The results obtained from using the app will be accurate or reliable</li>
+        <li>Any errors in the app will be corrected</li>
+      </ul>
+
+      <h2>Limitation of Liability</h2>
+      <p>To the fullest extent permitted by law, Marvey Studios shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from:</p>
+      <ul>
+        <li>Your use or inability to use the app</li>
+        <li>Any unauthorized access to or use of your data</li>
+        <li>Any errors or omissions in the app's content</li>
+      </ul>
+
+      <h2>Changes to Terms</h2>
+      <p>We reserve the right to modify these Terms at any time. We will notify users of any material changes by updating the "Last updated" date. Your continued use of the app after changes constitutes acceptance of the new Terms.</p>
+
+      <h2>Termination</h2>
+      <p>We may terminate or suspend your access to the app immediately, without prior notice, for any reason, including if you breach these Terms. You may stop using the app at any time by uninstalling it from your device.</p>
+
+      <h2>Governing Law</h2>
+      <p>These Terms shall be governed by and construed in accordance with the laws of Belgium, without regard to its conflict of law provisions.</p>
+
+      <h2>Contact Us</h2>
+      <p>If you have any questions about these Terms, please contact us at
+      <a href="mailto:hi@marveystudios.com">hi@marveystudios.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="./">← Back to BrickLog</a>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    const stored = localStorage.getItem('theme');
+    if (stored) root.setAttribute('data-theme', stored);
+    updateIcon();
+
+    toggle.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      const next = current === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      updateIcon();
+    });
+
+    function updateIcon() {
+      const current = root.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      toggle.textContent = current === 'dark' ? '☀️' : '🌙';
+    }
+  </script>
+
+</body>
+</html>
