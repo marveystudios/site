@@ -4,126 +4,132 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Marvey Studios</title>
-  <meta name="description" content="Marvey Studios builds focused iOS apps — BrickLog, StrideLog, SweatSlot, and Runway — for tracking, training, and race-day prep.">
+  <meta name="description" content="Small iPhone apps for people who like to keep track: BrickLog, Runway, SweatSlot and StrideLog. Made in Belgium by Anneleen.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="site.js"></script>
 </head>
 <body>
 
   <header class="site">
     <div class="wrap">
-      <div class="logo">Marvey Studios</div>
+      <a class="logo" href="./"><img src="dogs.svg" alt="" width="58" height="27">Marvey Studios</a>
       <nav class="site-nav">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="theme-toggle" id="themeToggle" type="button">Lights off</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="welcome">
       <div class="wrap">
-        <h1>Focused apps for people who like to keep track</h1>
-        <p>A family of focused apps for tracking your collection, training with purpose, and racing toward what's next.</p>
-      </div>
-    </section>
-
-    <section class="wrap">
-      <div class="app-grid">
-
-        <a class="app-card" href="bricklog/">
-          <span class="icon"><img src="bricklog-icon.png" alt="" width="44" height="44"></span>
-          <h2>BrickLog</h2>
-          <p>Track your LEGO collection, minifigures, and wishlist.</p>
-          <span class="status shipped">Available in the App Store</span>
-        </a>
-
-        <a class="app-card" href="stridelog/">
-          <span class="icon">
-            <img class="icon-light" src="stridelog/icon.png" alt="" width="44" height="44">
-            <img class="icon-dark" src="stridelog/icon-dark.png" alt="" width="44" height="44">
-          </span>
-          <h2>StrideLog</h2>
-          <p>Track your running shoes and know when it's time to retire a pair.</p>
-          <span class="status beta">TestFlight beta</span>
-        </a>
-
-        <a class="app-card" href="sweatslot/">
-          <span class="icon">
-            <img class="icon-light" src="sweatslot/icon.png" alt="" width="44" height="44">
-            <img class="icon-dark" src="sweatslot/icon-dark.png" alt="" width="44" height="44">
-          </span>
-          <h2>SweatSlot</h2>
-          <p>Plan your workouts and drag them straight onto your calendar.</p>
-          <span class="status shipped">Available in the App Store</span>
-        </a>
-
-        <a class="app-card" href="runway/">
-          <span class="icon">
-            <img class="icon-light" src="runway/icon.png" alt="" width="44" height="44">
-            <img class="icon-dark" src="runway/icon-dark.png" alt="" width="44" height="44">
-          </span>
-          <h2>Runway</h2>
-          <p>Count down to race day and build the habits that get you there.</p>
-          <span class="status shipped">Available in the App Store</span>
-        </a>
-
-      </div>
-    </section>
-
-    <section class="wrap about">
-      <h2>About</h2>
-      <div class="about-content">
-        <div class="about-text">
-          <p>Marvey Studios started the way most good ideas do: out of pure, mild frustration. I'm Anneleen and I'm the kind of person who loves tracking and organizing things a little too much, but I could never find an app that did it exactly the way I wanted. So, naturally, I decided to just make my own.</p>
-          <p>By day I'm an accountant, so "coding background" is not really my thing, although it had always piqued my interest. I'd tried to learn how to build apps a few times over the years, but it never quite stuck, until AI tools like Claude came along and finally made it click. Turns out all I needed was the right sidekick.</p>
-          <p>I'm based in Belgium, and I share this corner of the internet with my two dogs, Harvey and Marvel. Put their names together, and yep, that's where "Marvey" comes from.</p>
+        <div class="welcome-text">
+          <h1>Small iPhone apps for people who like to keep track</h1>
+          <p>So far: LEGO sets, race days, training weeks and running shoes. Made in Belgium by one person and supervised by two dogs.</p>
         </div>
-        <div class="about-photo">
-          <img src="about-photo.jpg" alt="Harvey and Marvel, Anneleen's two dogs">
+        <div class="dogs">
+          <svg viewBox="0 0 400 400" fill="none" stroke-width="27" aria-hidden="true">
+            <circle cx="200" cy="200" r="180" stroke="#2c5f4e"/>
+            <path d="M200 20A180 180 0 0 1 356 290" stroke="#7cc9a6" stroke-linecap="round"/>
+          </svg>
+          <img src="dogs.svg" alt="Silhouettes of Harvey and Marvel, the two dogs in the Marvey Studios logo" width="713" height="333">
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap about" id="about">
+      <figure class="about-photo">
+        <img src="about-photo.jpg" alt="Harvey and Marvel, Anneleen's two dogs" width="402" height="480">
+        <figcaption>Harvey and Marvel</figcaption>
+      </figure>
+      <div>
+        <h2>Hi, I'm Anneleen</h2>
+        <p>Marvey Studios started the way most good ideas do: out of pure, mild frustration. I'm the kind of person who loves tracking and organizing things a little too much, but I could never find an app that did it exactly the way I wanted. So, naturally, I decided to just make my own.</p>
+        <p>By day I'm an accountant, so "coding background" is not really my thing, although it had always piqued my interest. I'd tried to learn how to build apps a few times over the years, but it never quite stuck, until AI tools like Claude came along and finally made it click. Turns out all I needed was the right sidekick.</p>
+        <p>I'm based in Belgium, and I share this corner of the internet with my two dogs, Harvey and Marvel. Put their names together, and yep, that's where "Marvey" comes from.</p>
+      </div>
+    </section>
+
+    <section class="app app-bricklog">
+      <div class="wrap">
+        <div class="app-text">
+          <h2><img src="bricklog-icon.png" alt="" width="54" height="54">BrickLog</h2>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p class="why">I made BrickLog because I could never remember which sets I already had, or what I'd paid for them.</p>
+          <p>It keeps your LEGO sets, their minifigures and your wishlist in one place, and adds up the pieces and the prices.</p>
+          <div class="get">
+            <a class="badge" href="https://apps.apple.com/app/bricklog/id6757165461" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a>
+            <a href="bricklog/">More about BrickLog</a>
+          </div>
+        </div>
+        <div class="phones">
+          <img src="bricklog/collection-setdetail.png" alt="The Central Perk set in BrickLog, with pieces, price and minifigures" width="550" height="1000">
+          <img src="bricklog/collection.png" alt="A LEGO collection of 69 sets in BrickLog" width="550" height="1000">
+        </div>
+      </div>
+    </section>
+
+    <section class="app app-runway">
+      <div class="wrap">
+        <img class="shot" src="runway/home-countdown.png" alt="Runway counting down: 75 days to go until City Marathon, 9 of 12 daily habits done" width="900" height="802">
+        <div class="app-text">
+          <h2><img src="runway/icon-dark.png" alt="" width="54" height="54">Runway</h2>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p class="why">I made Runway because my running app knew about every run, but nothing about the stretching, strength work and sleep around them.</p>
+          <p>It counts down to your race and gives you a list of habits to tick off until you get there. Free, with a one-time Runway Plus purchase if you want more.</p>
+          <div class="get">
+            <a class="badge" href="https://apps.apple.com/app/id6796217899" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a>
+            <a href="runway/">More about Runway</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="app app-sweatslot">
+      <div class="wrap">
+        <div class="app-text">
+          <h2><img src="sweatslot/icon.png" alt="" width="54" height="54">SweatSlot</h2>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p class="why">I made SweatSlot because my workouts kept landing on evenings that were already full.</p>
+          <p>It shows your own calendar next to your training, so you can drag a run to a day that has room for it. Free, with a one-time SweatSlot Plus purchase if you want more.</p>
+          <div class="get">
+            <a class="badge" href="https://apps.apple.com/app/id6779625634" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a>
+            <a href="sweatslot/">More about SweatSlot</a>
+          </div>
+        </div>
+        <img class="shot" src="sweatslot/home-planner.png" alt="Dragging an easy run onto a free Friday in SweatSlot" width="845" height="1000">
+      </div>
+    </section>
+
+    <section class="app app-stridelog">
+      <div class="wrap">
+        <div>
+          <img class="big-icon icon-light" src="stridelog/icon.png" alt="" width="130" height="130">
+          <img class="big-icon icon-dark" src="stridelog/icon-dark.png" alt="" width="130" height="130">
+        </div>
+        <div>
+          <h2>StrideLog</h2>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p class="why">I made StrideLog because I never knew how far a pair of shoes had gone until my legs told me.</p>
+          <p>It counts the distance on each pair, using your Strava runs. StrideLog is still in beta on TestFlight and not in the App Store yet. <a href="stridelog/">Read more about StrideLog</a></p>
         </div>
       </div>
     </section>
 
     <section class="wrap contact" id="contact">
-      <h2>Get in touch</h2>
-      <p>Questions, feedback, or need support with one of the apps? I'd love to hear from you.</p>
-      <a class="contact-link" href="mailto:hi@marveystudios.com">📧 hi@marveystudios.com</a>
-      <a class="contact-link" href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">📷 @marvey_studios</a>
+      <h2>Say hello</h2>
+      <p>Questions, feedback, or need support with one of the apps? I'd love to hear from you. Write to <a href="mailto:hi@marveystudios.com">hi@marveystudios.com</a> or find me on Instagram as <a href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">@marvey_studios</a>.</p>
     </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
+      <span>&copy; 2026 Marvey Studios</span>
       <a href="privacy.html">Privacy Policy</a>
-      <span class="footer-sep">·</span>
-      &copy; 2026 Marvey Studios
     </div>
   </footer>
-
-  <script>
-    const toggle = document.getElementById('themeToggle');
-    const root = document.documentElement;
-    const stored = localStorage.getItem('theme');
-    if (stored) root.setAttribute('data-theme', stored);
-    updateIcon();
-
-    toggle.addEventListener('click', () => {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      const next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateIcon();
-    });
-
-    function updateIcon() {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      toggle.textContent = current === 'dark' ? '☀️' : '🌙';
-    }
-  </script>
 
 </body>
 </html>

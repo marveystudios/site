@@ -3,128 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>StrideLog — Marvey Studios</title>
-  <meta name="description" content="StrideLog helps you track your running shoes, monitor mileage, and sync with Strava. The simple way to manage your running gear.">
+  <title>StrideLog, a running shoe tracker | Marvey Studios</title>
+  <meta name="description" content="StrideLog keeps track of your running shoes and how far each pair has gone, using your Strava runs. In beta on TestFlight.">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="stylesheet" href="../style.css">
+  <script src="../site.js"></script>
 </head>
-<body>
+<body class="stridelog">
 
   <header class="site">
     <div class="wrap">
-      <a class="logo" href="../">Marvey Studios</a>
+      <a class="logo" href="../"><img src="../dogs.svg" alt="" width="58" height="27">Marvey Studios</a>
       <nav class="site-nav">
-        <a href="#features">Features</a>
-        <a href="#contact">Contact</a>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a class="optional" href="#features">Features</a>
+        <a href="#contact">Support</a>
+        <button class="theme-toggle" id="themeToggle" type="button">Lights off</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="intro">
       <div class="wrap">
-        <span class="hero-tag">👟 For Runners</span>
-        <h1>Track Your Running Shoes</h1>
-        <p>StrideLog helps you track your running shoes, monitor mileage through Strava, add more info, and get fun statistics. The simple way to manage your running gear.</p>
-        <span class="status beta">TestFlight beta</span>
-      </div>
-    </section>
-
-    <section class="features-bg" id="features">
-      <div class="wrap">
-        <h2 class="section-title">Everything You Need</h2>
-        <div class="features-grid">
-
-          <div class="feature-card">
-            <span class="icon">👟</span>
-            <h3>Shoe Tracking</h3>
-            <p>Log all your running shoes in one place. Track brand, model, and when you first laced them up.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">📏</span>
-            <h3>Mileage Tracking</h3>
-            <p>Know exactly how many kilometers — or miles — are on each pair. Never run a shoe into the ground by accident again.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🔗</span>
-            <h3>Powered by Strava</h3>
-            <p>Link your Strava account to automatically import your shoes and keep your mileage up to date after every run.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🗂️</span>
-            <h3>Reserve Shoes</h3>
-            <p>Track shoes you own but haven't added to Strava yet. Keep your full collection in one place.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🏁</span>
-            <h3>Retirement Tracking</h3>
-            <p>Retire worn-out shoes and keep a record of their lifetime mileage. A fitting send-off for faithful companions.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">📱</span>
-            <h3>Native iOS Experience</h3>
-            <p>Supports light and dark mode, iCloud sync across all your devices, and feels right at home on your iPhone.</p>
-          </div>
-
+        <div class="intro-text">
+          <h1>StrideLog</h1>
+          <p class="tagline">Know how far your running shoes have gone</p>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p>I made StrideLog because I never knew how far a pair of shoes had gone until my legs told me.</p>
+          <p><b>In beta on TestFlight, not in the App Store yet.</b></p>
         </div>
+        <img class="big-icon" src="icon.png" alt="StrideLog app icon: the sole of a running shoe inside a ring" width="180" height="180">
       </div>
     </section>
 
-    <section class="screenshots wrap">
-      <h2 class="section-title">See It in Action</h2>
-      <!-- Replace this placeholder with actual screenshot <img> tags when ready -->
-      <div class="screenshots-placeholder">
-        📸 Screenshots coming soon
-      </div>
+    <section class="wrap block" id="features">
+      <h2>What it does</h2>
+      <dl class="also">
+        <div><dt>Counts the distance</dt><dd>See how many kilometers or miles are on each pair, before you run one into the ground by accident.</dd></div>
+        <div><dt>Listens to Strava</dt><dd>Link your Strava account to import your shoes and keep their mileage up to date after every run.</dd></div>
+        <div><dt>Keeps the spare pairs</dt><dd>Add shoes you own but haven't put in Strava yet, so the whole shoe rack is in one place.</dd></div>
+        <div><dt>Says goodbye properly</dt><dd>Retire a worn-out pair and keep a record of everything it did for you.</dd></div>
+        <div><dt>On all your devices</dt><dd>Your shoes sync through your own iCloud account, in light or dark mode.</dd></div>
+      </dl>
     </section>
 
     <section class="wrap contact" id="contact">
       <h2>Get in touch</h2>
-      <p>Have questions, feedback, or want to be notified when StrideLog launches? I'd love to hear from you.</p>
-      <a class="contact-link" href="mailto:hi@marveystudios.com">📧 hi@marveystudios.com</a>
-      <a class="contact-link" href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">📷 @marvey_studios</a>
+      <p>Questions, feedback, or want to hear when StrideLog launches? I'd love to hear from you. Write to <a href="mailto:hi@marveystudios.com?subject=StrideLog">hi@marveystudios.com</a> or find me on Instagram as <a href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">@marvey_studios</a>.</p>
     </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
+      <span>&copy; 2026 Marvey Studios</span>
       <a href="../privacy.html">Privacy Policy</a>
-      <span class="footer-sep">·</span>
-      &copy; 2026 Marvey Studios
-      <span class="footer-note">Strava® is a trademark of Strava, Inc., which does not sponsor, authorize, or endorse this app.</span>
+      <span class="note">Strava® is a trademark of Strava, Inc., which does not sponsor, authorize, or endorse this app.</span>
     </div>
   </footer>
-
-  <script>
-    const toggle = document.getElementById('themeToggle');
-    const root = document.documentElement;
-    const stored = localStorage.getItem('theme');
-    if (stored) root.setAttribute('data-theme', stored);
-    updateIcon();
-
-    toggle.addEventListener('click', () => {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      const next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateIcon();
-    });
-
-    function updateIcon() {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      toggle.textContent = current === 'dark' ? '☀️' : '🌙';
-    }
-  </script>
 
 </body>
 </html>

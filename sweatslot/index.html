@@ -3,132 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SweatSlot — Marvey Studios</title>
-  <meta name="description" content="SweatSlot lets you plan workouts without cluttering your calendar app — define workout types and simple rules, then drag them straight onto a week, two-week, or month view.">
+  <title>SweatSlot, a workout planner that knows your calendar | Marvey Studios</title>
+  <meta name="description" content="SweatSlot shows your own calendar next to your workouts, so you can drag a run, swim or strength session to a day that has room for it.">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="stylesheet" href="../style.css">
+  <script src="../site.js"></script>
 </head>
-<body>
+<body class="sweatslot">
 
   <header class="site">
     <div class="wrap">
-      <a class="logo" href="../">Marvey Studios</a>
+      <a class="logo" href="../"><img src="../dogs.svg" alt="" width="58" height="27">Marvey Studios</a>
       <nav class="site-nav">
-        <a href="#features">Features</a>
-        <a href="#contact">Contact</a>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a class="optional" href="#features">Features</a>
+        <a href="#contact">Support</a>
+        <button class="theme-toggle" id="themeToggle" type="button">Lights off</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="intro">
       <div class="wrap">
-        <span class="hero-tag">🏋️ Smart Workout Planning</span>
-        <h1>Plan Workouts Without Cluttering Your Calendar</h1>
-        <p>SweatSlot lets you define your workout types and simple rules, then drag them straight onto your calendar. No more mental math about whether you've hit your training targets this week.</p>
-        <a href="https://apps.apple.com/app/id6779625634" target="_blank" rel="noopener" style="display:inline-block; margin-top:16px;">
-          <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44">
-        </a>
-      </div>
-    </section>
-
-    <section class="features-bg" id="features">
-      <div class="wrap">
-        <h2 class="section-title">Everything You Need</h2>
-        <div class="features-grid">
-
-          <div class="feature-card">
-            <span class="icon">🏋️</span>
-            <h3>Custom Workout Types</h3>
-            <p>Define your own workout types — running, cycling, strength, swimming, or anything else you train — each with a set duration.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">⚖️</span>
-            <h3>Min/Max Rules</h3>
-            <p>Set simple limits like "max one long run per week" or "at least 2 strength sessions per week," and let SweatSlot keep you on track. Part of SweatSlot Plus.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🔁</span>
-            <h3>Flexible Frequency</h3>
-            <p>Rules aren't limited to weekly. Set something like "at least one swim every 2 weeks" for lower-frequency training too. Part of SweatSlot Plus.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">📅</span>
-            <h3>Calendar-Aware</h3>
-            <p>Reads your existing calendar and shows it next to your workouts, so you always plan around what's already there. The week view is free; the two-week and month views come with SweatSlot Plus.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🖐️</span>
-            <h3>Drag to Plan</h3>
-            <p>Drag your workout types straight onto the calendar to fill out your training schedule in seconds, not tedious manual entries.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">📱</span>
-            <h3>Native iOS Experience</h3>
-            <p>Supports light and dark mode, iCloud sync across all your devices, and feels right at home on your iPhone.</p>
-          </div>
-
+        <div class="intro-text">
+          <h1>SweatSlot</h1>
+          <p class="tagline">Plan your workouts around the rest of your life</p>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p>I made SweatSlot because my workouts kept landing on evenings that were already full. Here I see both at once, and drag the run to a day that has room.</p>
+          <a class="badge" href="https://apps.apple.com/app/id6779625634" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a>
         </div>
+        <img class="shot" src="home-planner.png" alt="Dragging an easy run onto a free Friday" width="845" height="1000">
       </div>
     </section>
 
-    <section class="screenshots wrap">
-      <h2 class="section-title">See It in Action</h2>
-      <div class="screenshots-scroll">
-        <img src="week.png" alt="Week view: workouts next to your calendar events">
-        <img src="drag-and-drop.png" alt="Dragging a workout onto a free day in the two-week view (SweatSlot Plus)">
-        <img src="goals-and-limits.png" alt="Workout types with goals and limits (SweatSlot Plus)">
-        <img src="month.png" alt="Month view (SweatSlot Plus)">
-        <img src="workout-type.png" alt="Editing a workout type: duration, icon, color and goal">
+    <section class="wrap block" id="features">
+      <h2>Your calendar and your training, side by side</h2>
+      <p>SweatSlot reads your calendar and never changes anything in it. Your workouts stay in SweatSlot, so your calendar app doesn't fill up with them.</p>
+      <div class="views">
+        <figure><img class="screen" src="week.png" alt="Week view: workouts next to calendar events" width="460" height="1000"><figcaption><b>One week</b>Free</figcaption></figure>
+        <figure><img class="screen" src="drag-and-drop.png" alt="Two-week view, with a workout being dragged" width="460" height="1000"><figcaption><b>Two weeks</b>SweatSlot Plus</figcaption></figure>
+        <figure><img class="screen" src="month.png" alt="Month view" width="460" height="1000"><figcaption><b>A month</b>SweatSlot Plus</figcaption></figure>
       </div>
+    </section>
+
+    <section class="wrap block rules">
+      <div>
+        <h2>Tell it your rules</h2>
+        <p>With SweatSlot Plus, each type of workout can have a goal or a limit. SweatSlot warns you when a plan breaks one, but it never stops you.</p>
+        <ul class="rule-list">
+          <li style="background:#a85800"><span>Long run</span><span>at least 1 a week</span></li>
+          <li style="background:#c9281f"><span>Intervals</span><span>at most 1 a week</span></li>
+          <li style="background:#1a6f9c"><span>Swim</span><span>at least 1 every 2 weeks</span></li>
+        </ul>
+      </div>
+      <img class="screen" src="goals-and-limits.png" alt="Workout types with goals and limits" width="460" height="1000">
+    </section>
+
+    <section class="wrap block" id="plus">
+      <h2>Free, or SweatSlot Plus</h2>
+      <p>SweatSlot Plus is a one-time purchase. There is no subscription.</p>
+      <table class="plans">
+        <thead><tr><td></td><th scope="col">Free</th><th scope="col">Plus</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Workout types</th><td>Three</td><td>As many as you like</td></tr>
+          <tr><th scope="row">Views</th><td>Week</td><td>Week, two weeks and month</td></tr>
+          <tr><th scope="row">Your calendar next to it</th><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Goals and limits</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">Reminders</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">Copy last week's plan</th><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">iCloud sync</th><td>Yes</td><td>Yes</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section class="wrap contact" id="contact">
-      <h2>Get in touch</h2>
-      <p>Questions, feedback, or a problem with SweatSlot? I'd love to hear from you.</p>
-      <a class="contact-link" href="mailto:hi@marveystudios.com">📧 hi@marveystudios.com</a>
-      <a class="contact-link" href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">📷 @marvey_studios</a>
+      <h2>Support</h2>
+      <p>Questions, feedback, or a problem with SweatSlot? I'd love to hear from you. Write to <a href="mailto:hi@marveystudios.com?subject=SweatSlot">hi@marveystudios.com</a> or find me on Instagram as <a href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">@marvey_studios</a>.</p>
     </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
+      <span>&copy; 2026 Marvey Studios</span>
       <a href="../privacy.html">Privacy Policy</a>
-      <span class="footer-sep">·</span>
-      &copy; 2026 Marvey Studios
     </div>
   </footer>
-
-  <script>
-    const toggle = document.getElementById('themeToggle');
-    const root = document.documentElement;
-    const stored = localStorage.getItem('theme');
-    if (stored) root.setAttribute('data-theme', stored);
-    updateIcon();
-
-    toggle.addEventListener('click', () => {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      const next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateIcon();
-    });
-
-    function updateIcon() {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      toggle.textContent = current === 'dark' ? '☀️' : '🌙';
-    }
-  </script>
 
 </body>
 </html>

@@ -3,160 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Runway — Marvey Studios</title>
+  <title>Runway, a race countdown and habit tracker | Marvey Studios</title>
   <meta name="description" content="Runway counts down to your next race and tracks the daily habits that get you there: mobility, strength, sleep, nutrition and recovery. Free, with a one-time Runway Plus unlock.">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="stylesheet" href="../style.css">
+  <script src="../site.js"></script>
 </head>
-<body>
+<body class="runway">
 
   <header class="site">
     <div class="wrap">
-      <a class="logo" href="../">Marvey Studios</a>
+      <a class="logo" href="../"><img src="../dogs.svg" alt="" width="58" height="27">Marvey Studios</a>
       <nav class="site-nav">
-        <a href="#features">Features</a>
+        <a class="optional" href="#features">Features</a>
         <a href="#contact">Support</a>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="theme-toggle" id="themeToggle" type="button">Lights off</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="intro">
       <div class="wrap">
-        <span class="hero-tag">🏁 For Race Day</span>
-        <h1>Lock In For Your Next Race</h1>
-        <p>Runway counts down to race day and tracks the habits that get you there: mobility, strength, sleep, nutrition, recovery, and whatever else your training calls for.</p>
-        <a href="https://apps.apple.com/app/id6796217899" target="_blank" rel="noopener" style="display:inline-block; margin-top:16px;">
-          <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44">
-        </a>
+        <div class="intro-text">
+          <h1>Runway</h1>
+          <p class="tagline">Count down to race day, and do the small things that get you there</p>
+          <!-- PLACEHOLDER sentence, invented for the redesign: Anneleen to confirm or replace -->
+          <p>I made Runway because my running app knew about every run, but nothing about the stretching, strength work and sleep around them.</p>
+          <a class="badge" href="https://apps.apple.com/app/id6796217899" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a>
+        </div>
+        <img class="shot" src="home-countdown.png" alt="75 days to go until City Marathon, with rings for daily and weekly habits" width="900" height="802">
       </div>
     </section>
 
-    <section class="features-bg" id="features">
-      <div class="wrap">
-        <h2 class="section-title">Everything You Need</h2>
-        <div class="features-grid">
-
-          <div class="feature-card">
-            <span class="icon">🏁</span>
-            <h3>Race Countdown</h3>
-            <p>A big, clear countdown to your next race, with your training phase right next to it: base, build, taper or race week.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">✅</span>
-            <h3>Daily and Weekly Habits</h3>
-            <p>Track what happens around your runs. Your runs stay in your running app; Runway covers the rest, in categories you set up yourself.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🔥</span>
-            <h3>Streaks and Heatmap</h3>
-            <p>Every habit builds a streak, and a heatmap of the past year shows how consistent you have really been.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">📖</span>
-            <h3>Race Logbook</h3>
-            <p>Record distance, goal time and finish time. Runway works out your pace and keeps your personal bests for every distance.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🧩</span>
-            <h3>Widgets</h3>
-            <p>Keep race day in view on your Home Screen and Lock Screen. With Runway Plus you can tick off habits right from a widget.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">🔒</span>
-            <h3>Private by Design</h3>
-            <p>No account, no ads, no tracking. Your data stays on your device and in your own iCloud, synced between iPhone and iPad.</p>
-          </div>
-
+    <section class="wrap block" id="features">
+      <h2>From today to the finish line</h2>
+      <div class="road">
+        <div class="stop">
+          <img class="screen" src="today.png" alt="Today: race countdown and habits" width="460" height="1000">
+          <div class="stop-text"><h3>Today</h3><p>The days left, your training phase (base, build, taper or race week) and the habits you want to tick off. Your runs stay in your running app.</p></div>
+        </div>
+        <div class="stop">
+          <img class="screen" src="widgets.png" alt="Runway widgets on the Home Screen" width="460" height="1000">
+          <div class="stop-text"><h3>On your Home Screen</h3><p>Widgets for your Home Screen and Lock Screen. With Runway Plus you can tick off a habit without opening the app.</p></div>
+        </div>
+        <div class="stop">
+          <img class="screen" src="history.png" alt="History: heatmap and streaks" width="460" height="1000">
+          <div class="stop-text"><h3>The weeks behind you</h3><p>Every habit builds a streak, and a heatmap of the past year shows how consistent you have really been.</p></div>
+        </div>
+        <div class="stop">
+          <img class="screen" src="races.png" alt="Races: upcoming races, personal bests and results" width="460" height="1000">
+          <div class="stop-text"><h3>Your results</h3><p>Note your distance, goal and finish time. Runway works out your pace and keeps your personal best for every distance.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="screenshots wrap">
-      <h2 class="section-title">See It in Action</h2>
-      <div class="screenshots-scroll">
-        <img src="today.png" alt="Today: race countdown and habits">
-        <img src="widgets.png" alt="Runway widgets on the Home Screen">
-        <img src="races.png" alt="Races: upcoming races, personal bests and results">
-        <img src="history.png" alt="History: heatmap and streaks">
-        <img src="today-blue.png" alt="Today in the blue color scheme">
-        <img src="today-dark.png" alt="Today in dark mode">
-      </div>
-    </section>
-
-    <section class="features-bg" id="plus">
-      <div class="wrap">
-        <h2 class="section-title">Free, With Runway Plus if You Want More</h2>
-        <div class="features-grid">
-
-          <div class="feature-card">
-            <span class="icon">🎽</span>
-            <h3>Free</h3>
-            <p>One race, the Race Countdown widget, as many habits as you like, streaks, the heatmap and iCloud sync.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">✨</span>
-            <h3>Runway Plus</h3>
-            <p>A one-time purchase, no subscription. Unlimited races, every widget, seven color schemes, alternative app icons and a heatmap in your own color.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="icon">↩️</span>
-            <h3>Already Bought It?</h3>
-            <p>On a new device, open Settings in Runway, tap Runway Plus and choose Restore Purchase. Use the same Apple Account you bought it with.</p>
-          </div>
-
-        </div>
-      </div>
+    <section class="wrap block" id="plus">
+      <h2>Free, or Runway Plus</h2>
+      <p>Runway Plus is a one-time purchase. There is no subscription.</p>
+      <table class="plans">
+        <thead><tr><td></td><th scope="col">Free</th><th scope="col">Plus</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Races</th><td>One</td><td>As many as you like</td></tr>
+          <tr><th scope="row">Habits, streaks, heatmap</th><td>Yes</td><td>Yes, with a heatmap in your own color</td></tr>
+          <tr><th scope="row">Widgets</th><td>Race Countdown</td><td>All of them</td></tr>
+          <tr><th scope="row">Looks</th><td>Standard</td><td>Seven color schemes and other app icons</td></tr>
+          <tr><th scope="row">iCloud sync</th><td>Yes</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+      <p><b>Already bought it?</b> On a new device, open Settings in Runway, tap Runway Plus and choose Restore Purchase. Use the same Apple Account you bought it with.</p>
+      <p><b>Your data</b> stays on your device and in your own iCloud, synced between iPhone and iPad. No account, no ads, no tracking.</p>
     </section>
 
     <section class="wrap contact" id="contact">
       <h2>Support</h2>
-      <p>Questions, feedback, or a problem with Runway? Send a message and I'll get back to you.</p>
-      <a class="contact-link" href="mailto:hi@marveystudios.com?subject=Runway">📧 hi@marveystudios.com</a>
-      <a class="contact-link" href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">📷 @marvey_studios</a>
+      <p>Questions, feedback, or a problem with Runway? Send a message and I'll get back to you. Write to <a href="mailto:hi@marveystudios.com?subject=Runway">hi@marveystudios.com</a> or find me on Instagram as <a href="https://www.instagram.com/marvey_studios/" target="_blank" rel="noopener">@marvey_studios</a>.</p>
     </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
+      <span>&copy; 2026 Marvey Studios</span>
       <a href="../privacy.html">Privacy Policy</a>
-      <span class="footer-sep">·</span>
-      &copy; 2026 Marvey Studios
     </div>
   </footer>
-
-  <script>
-    const toggle = document.getElementById('themeToggle');
-    const root = document.documentElement;
-    const stored = localStorage.getItem('theme');
-    if (stored) root.setAttribute('data-theme', stored);
-    updateIcon();
-
-    toggle.addEventListener('click', () => {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      const next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateIcon();
-    });
-
-    function updateIcon() {
-      const current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      toggle.textContent = current === 'dark' ? '☀️' : '🌙';
-    }
-  </script>
 
 </body>
 </html>
