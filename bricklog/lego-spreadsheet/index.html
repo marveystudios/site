@@ -63,21 +63,23 @@
 
     <section class="wrap block">
       <h2>What goes in the columns</h2>
-      <p>Only the set number is required, so a file with that single column is enough. The column names have to match the ones below, but the order doesn't matter, and columns BrickLog doesn't know are skipped. The three sets in the template are examples, so delete them first.</p>
+      <p>Only the set number is required, so a file with that single column is enough. The first row holds the column names. Capitals and the order don't matter, and columns BrickLog doesn't know are skipped. The three sets in the template are examples, so delete them first.</p>
       <div class="table-scroll">
         <table class="plans columns">
           <thead><tr><th>Column</th><th>What to type</th><th>Example</th></tr></thead>
           <tbody>
             <tr><th>Set Number</th><td>The number on the box</td><td>10316</td></tr>
-            <tr><th>Status</th><td><i>collection</i> or <i>wishlist</i>, without capitals. Empty means collection.</td><td>wishlist</td></tr>
+            <tr><th>Status</th><td><i>collection</i> or <i>wishlist</i>. <i>Owned</i> and <i>wanted</i> work too. Empty means collection.</td><td>wishlist</td></tr>
             <tr><th>Name</th><td>Only if you want your own name for the set</td><td>Tree House</td></tr>
-            <tr><th>Purchase Price</th><td>Just the number, with a point and no currency sign</td><td>199.99</td></tr>
-            <tr><th>Purchase Date</th><td>Year, month, day</td><td>2024-12-28</td></tr>
-            <tr><th>Is Built</th><td><i>true</i> if it's built, otherwise <i>false</i> or empty</td><td>true</td></tr>
-            <tr><th>Priority</th><td>For your wishlist: 1 is low, 2 is medium, 3 is high</td><td>3</td></tr>
+            <tr><th>Purchase Price</th><td>With a point or a comma. A currency sign is fine, but BrickLog shows every price in the currency you picked in Settings.</td><td>199.99 or €199,99</td></tr>
+            <tr><th>Purchase Date</th><td>Day, month and year, in the order you're used to</td><td>2024-12-28 or 28/12/2024</td></tr>
+            <tr><th>Is Built</th><td><i>yes</i> or <i>no</i>. Empty means no.</td><td>yes</td></tr>
+            <tr><th>Priority</th><td>For your wishlist: 1 is low, 2 is medium, 3 is high. The words work too.</td><td>3</td></tr>
           </tbody>
         </table>
       </div>
+      <p class="after">Does your own spreadsheet have columns called Theme, Year, Pieces, Dimensions, Custom Theme or Is Retired? BrickLog reads those too. The full list is in the app: open Settings and tap the info button at Import &amp; Export.</p>
+      <p>This page is about BrickLog 2027.01 and newer. Your version is near the bottom of Settings. If it's older, update BrickLog first. Older versions only read files with commas between the columns, <i>wishlist</i> without capitals, prices like 199.99, dates like 2024-12-28 and <i>true</i> for a built set.</p>
     </section>
 
     <section class="wrap block follows">
@@ -87,7 +89,7 @@
         <div><dt>Google Sheets</dt><dd>On a computer, choose File, Download, Comma Separated Values.</dd></div>
         <div><dt>Excel</dt><dd>Choose Save As and pick CSV UTF-8 as the file format.</dd></div>
       </dl>
-      <p class="after">Then put the file somewhere your iPhone can reach it, such as iCloud Drive, or send it over with AirDrop.</p>
+      <p class="after">It doesn't matter whether your spreadsheet app puts commas or semicolons between the columns, BrickLog reads both. Put the file somewhere your iPhone can reach it, such as iCloud Drive, or send it over with AirDrop.</p>
     </section>
 
     <section class="wrap block follows">
@@ -95,18 +97,19 @@
       <ol class="steps">
         <li>Open Settings in BrickLog and tap <b>Import from CSV</b>.</li>
         <li>BrickLog suggests adding your own free Rebrickable key. That's worth doing for a long list. For a short one, tap <b>Continue Anyway</b>.</li>
-        <li>Pick your file. Your sets appear right away, and the photos and details follow one by one.</li>
-        <li>Keep BrickLog open until it says the fetch is complete. Count on roughly five minutes for 100 sets.</li>
+        <li>Pick your file. BrickLog tells you how many sets it added, and if it skipped rows or couldn't read something.</li>
+        <li>Your sets appear right away, and the photos and details follow one by one. Count on roughly five minutes for 100 sets. If you close BrickLog before it's done, it carries on the next time you open it.</li>
       </ol>
     </section>
 
     <section class="wrap block follows">
       <h2>If something looks off</h2>
       <dl class="also">
-        <div><dt>"CSV must have a 'Set Number' column"</dt><dd>Open the file in a text editor and look at the first line. If you see semicolons between the words, your spreadsheet app follows a region that writes prices with a comma. Replace every semicolon with a comma, save, and import again. A file with only set numbers never has this problem.</dd></div>
-        <div><dt>Prices or dates are missing</dt><dd>Check that they look like 199.99 and 2024-12-28. Anything else is left empty.</dd></div>
-        <div><dt>A wishlist set landed in your collection</dt><dd>Write <i>wishlist</i> without a capital.</dd></div>
-        <div><dt>Fewer sets than you expected</dt><dd>BrickLog keeps one entry per set number, so a second copy of the same set is skipped, and so are sets you had already added.</dd></div>
+        <div><dt>"CSV must have a 'Set Number' column"</dt><dd>BrickLog looks for a column called Set Number in the first row. Other names, such as Set No. or just Number, aren't recognised. If the file comes from Numbers, check that you left the table names out, because otherwise the first row is the name of the table.</dd></div>
+        <div><dt>"Nothing was imported"</dt><dd>If the message mentions a quotation mark, there's a cell that starts with one and never closes it, so BrickLog can't tell where the cell ends. The message names the row. Take the quotation mark out, save, and import again.</dd></div>
+        <div><dt>The day and the month are swapped</dt><dd>03/04/2024 can be 3 April or March 4. One clear date in your file, such as 28/12/2024, shows BrickLog how to read the others. If there isn't one, it follows the region your iPhone is set to and tells you so. Dates like 2024-12-28 are always clear.</dd></div>
+        <div><dt>A price, a date or another value is missing</dt><dd>The set is added, but a value BrickLog can't read is left out. The message after the import lists the first five with their row. A status it doesn't know puts the set in your collection. Correct these in the app, because a second import skips the sets you already have.</dd></div>
+        <div><dt>Fewer sets than you expected</dt><dd>Sets that were already in BrickLog are skipped, and so are rows without a set number. The message after the import gives the row numbers, up to eight of each. If you have the same set twice, list it twice and you get both.</dd></div>
       </dl>
     </section>
 
