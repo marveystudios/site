@@ -40,8 +40,8 @@
       <div class="wrap">
         <div class="intro-text">
           <h1>Move your LEGO® spreadsheet to your iPhone</h1>
-          <p>If your sets live in a spreadsheet, you don't have to type them in again. Put the set numbers in one column, save the file as CSV and import it into BrickLog. The names, photos, piece counts and minifigures are looked up for you.</p>
-          <p>No spreadsheet yet? Start with this one. It's free, and it works fine without the app too.</p>
+          <p>You don't have to type your sets in again. Import your list into BrickLog, and the names, photos, piece counts and minifigures are looked up for you.</p>
+          <p>No spreadsheet yet? Start with this free one.</p>
           <p class="downloads">
             <a class="button" href="lego-collection-template.xlsx" download>Template for Excel and Numbers</a>
             <a href="lego-collection-template.csv" download>Same template as CSV</a>
@@ -61,63 +61,129 @@
       </div>
     </section>
 
-    <section class="wrap block">
-      <h2>What goes in the columns</h2>
-      <p>Only the set number is required, so a file with that single column is enough. The first row holds the column names. Capitals and the order don't matter, and columns BrickLog doesn't know are skipped. The three sets in the template are examples, so delete them first.</p>
-      <div class="table-scroll">
-        <table class="plans columns">
-          <thead><tr><th>Column</th><th>What to type</th><th>Example</th></tr></thead>
-          <tbody>
-            <tr><th>Set Number</th><td>The number on the box</td><td>10316</td></tr>
-            <tr><th>Status</th><td><i>collection</i> or <i>wishlist</i>. <i>Owned</i> and <i>wanted</i> work too. Empty means collection.</td><td>wishlist</td></tr>
-            <tr><th>Name</th><td>Only if you want your own name for the set</td><td>Tree House</td></tr>
-            <tr><th>Purchase Price</th><td>With a point or a comma. A currency sign is fine, but BrickLog shows every price in the currency you picked in Settings.</td><td>199.99 or €199,99</td></tr>
-            <tr><th>Purchase Date</th><td>Day, month and year, in the order you're used to</td><td>2024-12-28 or 28/12/2024</td></tr>
-            <tr><th>Is Built</th><td><i>true</i> or <i>false</i>. <i>Yes</i> and <i>no</i> work too. Empty means false.</td><td>true</td></tr>
-            <tr><th>Priority</th><td>For your wishlist: 1 is low, 2 is medium, 3 is high. The words work too.</td><td>3</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="after">Does your own spreadsheet have columns called Theme, Year, Pieces, Dimensions, Custom Theme or Is Retired? BrickLog reads those too. The full list is in the app: open Settings and tap the info button at Import &amp; Export.</p>
-      <p>This page is about BrickLog 2027.01 and newer. Your version is near the bottom of Settings. If yours is older, check for an update. The template works in older versions too, but they're stricter. They need commas between the columns, the column names spelled as above, <i>collection</i> or <i>wishlist</i> without capitals, prices like 199.99, dates like 2024-12-28 and <i>true</i> for a built set. They also skip a second copy of the same set, and you have to keep BrickLog open until all the details are in.</p>
-    </section>
-
-    <section class="wrap block follows">
-      <h2>Save it as a CSV file</h2>
-      <dl class="also">
-        <div><dt>Numbers</dt><dd>On a Mac, choose File, Export To, CSV. On an iPhone, tap the More button and then Export. Leave the option to include table names off.</dd></div>
-        <div><dt>Google Sheets</dt><dd>On a computer, choose File, Download, Comma Separated Values.</dd></div>
-        <div><dt>Excel</dt><dd>Choose Save As and pick CSV UTF-8 as the file format.</dd></div>
-      </dl>
-      <p class="after">It doesn't matter whether your spreadsheet app puts commas or semicolons between the columns, BrickLog reads both. Put the file somewhere your iPhone can reach it, such as iCloud Drive, or send it over with AirDrop.</p>
-    </section>
-
-    <section class="wrap block follows">
-      <h2>Import it into BrickLog</h2>
-      <ol class="steps">
-        <li>Open Settings in BrickLog and tap <b>Import from CSV</b>.</li>
-        <li>BrickLog suggests adding your own free Rebrickable key. That's worth doing for a long list. For a short one, tap <b>Continue Anyway</b>.</li>
-        <li>Pick your file. BrickLog tells you how many sets it added, and if it skipped rows or couldn't read something.</li>
-        <li>Your sets appear right away, and the photos and details follow one by one. Count on roughly five minutes for 100 sets. If you close BrickLog before it's done, it carries on the next time you open it.</li>
+    <section class="wrap route-block">
+      <ol class="route">
+        <li><a href="#columns">
+          <svg viewBox="0 0 160 120" aria-hidden="true">
+            <rect x="14" y="16" width="132" height="88" rx="8" fill="#fff" stroke="#2b2205" stroke-width="3"/>
+            <path d="M15.5 42V24a6.5 6.5 0 0 1 6.5-6.5h116a6.5 6.5 0 0 1 6.5 6.5v18z" fill="#ffca2b"/>
+            <path d="M15 42h130M15 63h130M15 84h130M72 17v86" stroke="#2b2205" stroke-width="2" fill="none"/>
+            <path d="M26 30h34M84 30h28" stroke="#2b2205" stroke-width="5" stroke-linecap="round"/>
+            <path d="M26 53h26M26 74h26M26 94h26M84 53h42M84 74h42M84 94h32" stroke="#a79f8b" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <span>Fill in your sets</span></a></li>
+        <li><a href="#save">
+          <svg viewBox="0 0 160 120" aria-hidden="true">
+            <path d="M46 10h48l24 24v68a8 8 0 0 1-8 8H46a8 8 0 0 1-8-8V18a8 8 0 0 1 8-8z" fill="#fff" stroke="#2b2205" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M94 10v24h24" fill="#e9e3d5" stroke="#2b2205" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M52 30h26M52 44h44M52 92h52" stroke="#a79f8b" stroke-width="5" stroke-linecap="round"/>
+            <rect x="26" y="55" width="72" height="26" rx="5" fill="#1d4438"/>
+            <text x="62" y="74" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1" fill="#f5f0e8">CSV</text>
+          </svg>
+          <span>Save it as CSV</span></a></li>
+        <li><a href="#import">
+          <svg viewBox="0 0 160 120" aria-hidden="true">
+            <rect x="49" y="5" width="62" height="110" rx="13" fill="#1b2a24" stroke="#5d6f66" stroke-width="2"/>
+            <rect x="54" y="10" width="52" height="100" rx="9" fill="#fff"/>
+            <rect x="70" y="14" width="20" height="5" rx="2.5" fill="#1b2a24"/>
+            <rect x="60" y="28" width="14" height="14" rx="3" fill="#ffca2b"/><rect x="60" y="49" width="14" height="14" rx="3" fill="#7cc9a6"/><rect x="60" y="70" width="14" height="14" rx="3" fill="#ffca2b"/>
+            <path d="M81 35h18M81 56h18M81 77h18" stroke="#a79f8b" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="108" cy="96" r="15" fill="#2f9e74" stroke="#fff" stroke-width="3"/>
+            <path d="M101 96l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Import it into BrickLog</span></a></li>
       </ol>
+      <p class="version">These steps are for BrickLog 2027.01 and newer, so update the app first.</p>
+    </section>
+
+    <section class="wrap block follows" id="columns">
+      <h2>What goes in the columns</h2>
+      <p>Only the set number is required. The first row holds the column names, in any order. The three sets in the template are examples, so delete them first.</p>
+      <table class="plans columns">
+        <thead><tr><th>Column</th><th>What to type</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><th>Set Number</th><td>The number on the box</td><td>10316</td></tr>
+          <tr><th>Status</th><td><i>collection</i> or <i>wishlist</i>. Empty means collection.</td><td>wishlist</td></tr>
+          <tr><th>Name</th><td>Only if you want your own name for the set</td><td>Tree House</td></tr>
+          <tr><th>Purchase Price</th><td>With a point or a comma</td><td>199.99</td></tr>
+          <tr><th>Purchase Date</th><td>In the order you're used to</td><td>28/12/2024</td></tr>
+          <tr><th>Is Built</th><td><i>true</i> or <i>false</i>, <i>yes</i> or <i>no</i></td><td>true</td></tr>
+          <tr><th>Priority</th><td>For your wishlist, from 1 (low) to 3 (high)</td><td>3</td></tr>
+        </tbody>
+      </table>
+      <div class="more-columns">
+        <h3>BrickLog reads these too</h3>
+        <ul class="labels"><li>Theme</li><li>Year</li><li>Pieces</li><li>Dimensions</li><li>Custom Theme</li><li>Is Retired</li></ul>
+      </div>
+    </section>
+
+    <section class="wrap block follows" id="save">
+      <h2>Save it as a CSV file</h2>
+      <div class="exports">
+        <div>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffca2b"/><path d="M14 35V25M24 35V13M34 35V19" stroke="#2b2205" stroke-width="6" stroke-linecap="round"/></svg>
+          <h3>Numbers</h3>
+          <ol class="path"><li>File</li><li>Export To</li><li>CSV</li></ol>
+          <p>Leave the table names out. On an iPhone, Export is behind the More button.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffca2b"/><path d="M12 13h24v22H12zM12 20.5h24M12 27.7h24M24 13v22" fill="none" stroke="#2b2205" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>Google Sheets</h3>
+          <ol class="path"><li>File</li><li>Download</li><li>Comma Separated Values</li></ol>
+          <p>Do this on a computer.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffca2b"/><path d="M12 12h24v24H12zM20 12v24M12 20h24" fill="none" stroke="#2b2205" stroke-width="3" stroke-linejoin="round"/><path d="M25 28h6" stroke="#2b2205" stroke-width="4" stroke-linecap="round"/></svg>
+          <h3>Excel</h3>
+          <ol class="path"><li>File</li><li>Save As</li><li>CSV UTF-8</li></ol>
+          <p>Commas or semicolons in the file, both work.</p>
+        </div>
+      </div>
+      <p class="handoff">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="15" y="5" width="18" height="38" rx="4.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 14v14M18.5 23l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Then put the file in iCloud Drive, or send it to your iPhone with AirDrop.</span>
+      </p>
+    </section>
+
+    <section class="wrap block follows import" id="import">
+      <div>
+        <h2>Import it into BrickLog</h2>
+        <ol class="steps">
+          <li>Open Settings and tap <b>Import from CSV</b>.</li>
+          <li>BrickLog suggests adding your own free Rebrickable key. For a long list that's worth it. For a short one, tap <b>Continue Anyway</b>.</li>
+          <li>Pick your file. BrickLog tells you what it added and what it couldn't read.</li>
+          <li>The photos and details follow one by one, in roughly five minutes for 100 sets. If you close the app, it carries on the next time you open it.</li>
+        </ol>
+      </div>
+      <div class="handsets">
+        <img src="import-result.jpg" alt="The Import Results message in BrickLog: 9 sets imported, one extra copy, and a price in row 6 that couldn't be read" width="600" height="1304" loading="lazy">
+        <img src="import-collection.jpg" alt="The imported sets in the BrickLog collection, with their photos, piece counts and prices" width="600" height="1304" loading="lazy">
+      </div>
     </section>
 
     <section class="wrap block follows">
       <h2>If something looks off</h2>
-      <dl class="also">
-        <div><dt>"CSV must have a 'Set Number' column"</dt><dd>BrickLog looks for a column called Set Number in the first row. Other names, such as Set No. or just Number, aren't recognised. If the file comes from Numbers, check that you left the table names out, because otherwise the first row is the name of the table.</dd></div>
-        <div><dt>"Nothing was imported"</dt><dd>If the message mentions a quotation mark, there's a cell that starts with one and never closes it, so BrickLog can't tell where the cell ends. The message names the row. Take the quotation mark out, save, and import again.</dd></div>
-        <div><dt>The day and the month are swapped</dt><dd>03/04/2024 can be 3 April or March 4. One clear date in your file, such as 28/12/2024, shows BrickLog how to read the others. If there isn't one, it follows the region your iPhone is set to and tells you so. Dates like 2024-12-28 are always clear.</dd></div>
-        <div><dt>A price, a date or another value is missing</dt><dd>The set is added, but a value BrickLog can't read is left out. The message after the import lists the first five with their row. A status it doesn't know puts the set in your collection. Correct these in the app, because a second import skips the sets you already have.</dd></div>
-        <div><dt>Fewer sets than you expected</dt><dd>Sets that were already in BrickLog are skipped, and so are rows without a set number. The message after the import gives the row numbers, up to eight of each. If you have the same set twice, list it twice and you get both.</dd></div>
-      </dl>
+      <div class="fixes">
+        <details><summary>"CSV must have a 'Set Number' column"</summary><p>The first row needs a column called Set Number. Names like Set No. or Number don't work. If you use Numbers, export again without the table names.</p></details>
+        <details><summary>"Nothing was imported"</summary><p>A cell starts with a quotation mark that never closes. The message names the row. Take the mark out and import again.</p></details>
+        <details><summary>The day and the month are swapped</summary><p>03/04/2024 can be 3 April or March 4. One clear date in your file, such as 28/12/2024, settles it. Without one, BrickLog follows the region of your iPhone.</p></details>
+        <details><summary>A price or a date is missing</summary><p>BrickLog leaves out what it can't read and lists the first five, with their row. Correct them in the app, because a second import skips the sets you already have.</p></details>
+        <details><summary>Fewer sets than you expected</summary><p>Sets that were already in BrickLog are skipped, and so are rows without a set number. A set that's in your file twice is added twice.</p></details>
+      </div>
     </section>
 
     <section class="wrap contact" id="contact">
-      <h2>Don't have BrickLog yet?</h2>
-      <p>It keeps your sets, minifigures and wishlist together on your iPhone and iPad, and you can export everything to CSV again whenever you like. You pay once, there's no subscription. <a href="../">See what it looks like</a>, or get it here:</p>
-      <p><a class="badge" href="https://apps.apple.com/app/bricklog/id6757165461" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a></p>
-      <p>Stuck on an import? Write to <a href="mailto:hi@marveystudios.com?subject=BrickLog%20import">hi@marveystudios.com</a>.</p>
+      <div class="contact-pair">
+        <div>
+          <h2>Don't have BrickLog yet?</h2>
+          <p>You pay once, there's no subscription. <a href="../">See what it looks like</a>, or get it here:</p>
+          <p><a class="badge" href="https://apps.apple.com/app/bricklog/id6757165461" target="_blank" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></a></p>
+        </div>
+        <div>
+          <h2>Stuck on an import?</h2>
+          <p>Write to <a href="mailto:hi@marveystudios.com?subject=BrickLog%20import">hi@marveystudios.com</a>.</p>
+        </div>
+      </div>
     </section>
   </main>
 
